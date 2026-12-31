@@ -1,0 +1,11 @@
+title: Anthony Byrd
+description: Anthony Byrd's personal and technical blog
+url: "https://fyrebyrd75.github.io"
+baseurl: ""
+github_username: Fyrebyrd75
+linkedin_username:
+profile_image:
+
+theme: minima
+plugins:
+  - jekyll-feed
