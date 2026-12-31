@@ -1,10 +1,11 @@
 # Anthony Byrd's blog
 
-A Jekyll blog using the Minima theme, ready for GitHub Pages.
+A Jekyll blog using the Minima theme with Solarized Dark colors, ready for GitHub Pages.
 
 ## Run locally
 
-Install Ruby and Bundler, then run:
+Install Ruby 4.0 and Bundler. On Windows, use RubyInstaller with Devkit and
+complete the MSYS2 setup so native dependencies can be installed. Then run:
 
 ```sh
 bundle install
@@ -21,9 +22,24 @@ Visit <http://localhost:4000>. Restart Jekyll after changing `_config.yml`.
 - Set `linkedin_username` in `_config.yml` to the part of your LinkedIn
   profile URL after `https://www.linkedin.com/in/`. A LinkedIn link will appear
   on the About page and in the footer.
-- Replace `assets/favicon.svg` with your own favicon if desired.
-- Add posts to `_posts/` using the `YYYY-MM-DD-title.md` filename format and
-  front matter shown in the welcome post.
+- Replace `assets/LI-In-Bug.png` to change the LinkedIn footer icon.
+- Add pages as `.md` files. They use the `page` layout automatically, so the
+  front matter only needs a title:
 
-For GitHub Pages, configure the repository to deploy from the branch containing
-these files. See [GitHub's Pages documentation](https://docs.github.com/en/pages/getting-started-with-github-pages/configuring-a-publishing-source-for-your-github-pages-site).
+  ```markdown
+  ---
+  title: Projects
+  ---
+
+  Page content in Markdown.
+  ```
+
+- Add posts to `_posts/` using the `YYYY-MM-DD-title.md` filename format. They
+  use the `post` layout automatically.
+
+## Deploy
+
+In the repository's **Settings > Pages**, set the build and deployment source
+to **GitHub Actions**. The Jekyll workflow builds and deploys pushes to `main`;
+it can also be started manually from the Actions tab. See
+[GitHub's Pages documentation](https://docs.github.com/en/pages/getting-started-with-github-pages/configuring-a-publishing-source-for-your-github-pages-site).

@@ -1,0 +1,110 @@
+---
+---
+
+$text-color: #93a1a1;
+$background-color: #002b36;
+$brand-color: #5fb8d5;
+$grey-color: #93a1a1;
+$grey-color-light: #586e75;
+$grey-color-dark: #eee8d5;
+
+@import "minima";
+
+a:visited {
+  color: #c4a4dc;
+}
+
+pre,
+code,
+.highlight,
+.highlighter-rouge .highlight {
+  color: $text-color;
+  background-color: #073642;
+}
+
+table {
+  color: $text-color;
+
+  tr:nth-child(even),
+  th {
+    background-color: #073642;
+  }
+
+  th,
+  td {
+    border-color: $grey-color-light;
+  }
+}
+
+.highlight {
+  .c, .cm, .cp, .c1, .cs, .go, .gp, .w, .bp {
+    color: #a6b6b6;
+  }
+
+  .k, .kc, .kd, .kp, .kr, .kt, .o, .ow, .nt {
+    color: #89b4e8;
+  }
+
+  .s, .sb, .sc, .sd, .s2, .se, .sh, .si, .sx, .sr, .s1, .ss {
+    color: #b6c66b;
+  }
+
+  .m, .mf, .mh, .mi, .mo, .il, .no, .nv, .vc, .vg, .vi {
+    color: #c4a4dc;
+  }
+
+  .na, .nb, .nc, .ni, .ne, .nf, .nn, .gh, .gu {
+    color: #75c4bb;
+  }
+
+  .err, .gr, .gt, .gd, .gd .x {
+    color: #ff9a8b;
+    background-color: transparent;
+  }
+
+  .gi, .gi .x {
+    color: #b6c66b;
+    background-color: transparent;
+  }
+}
+
+.site-brand {
+  float: left;
+
+  // Leave room for the mobile menu button
+  @include media-query($on-palm) {
+    max-width: calc(100% - 50px);
+  }
+}
+
+.site-brand .site-title {
+  float: none;
+  display: block;
+}
+
+.site-subtitle {
+  margin-top: -10px;
+  margin-bottom: 8px;
+  font-size: $small-font-size;
+  color: $grey-color;
+}
+
+.site-footer .social-media-list {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 1.5rem;
+  margin-bottom: 0;
+
+  li + li {
+    padding-top: 0;
+  }
+}
+
+.social-media-list a[href^="https://www.linkedin.com/in/"] .svg-icon {
+  background: url("{{ '/assets/LI-In-Bug.png' | relative_url }}") left center / 16px 16px no-repeat;
+
+  use {
+    visibility: hidden;
+  }
+}
