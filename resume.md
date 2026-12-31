@@ -6,9 +6,9 @@ permalink: /resume/
 # Anthony Byrd
 ## Skills & Abilities
 
-- **Technologies:** Azure, AWS, VMware, GitHub, GitLab, CircleCI, Octopus Deploy, Terraform, Docker, CloudFormation
-- **Languages:** PowerShell, Bash, Python, JavaScript
-- **Hard Skills:** Automation, Infrastructure Management, Security, Compliance, Cloud Architecture
+- **Technologies:** Azure, AWS, Windows Server, Linux, VMware, GitHub, GitLab, CircleCI, Octopus Deploy, Terraform, Docker, CloudFormation
+- **Languages:** PowerShell, Bash, Python
+- **Hard Skills:** Automation, Scripting, Infrastructure Management, Security, Compliance, Cloud Architecture
 
 ## Experience
 
@@ -22,7 +22,7 @@ permalink: /resume/
 - Performed preventative maintenance on physical server hosts, ensuring optimal performance and uptime.
 - Configured and implemented remote networking solutions for physical equipment, enabling administration and remote access.
 - Worked collaboratively within a team to resolve incidents in a timely manner.
-- Streamlined business processes using Power Automate to automate manual tasks, resulting in a 75% increase in process velocity.
+- Streamlined business processes using Power Automate to automate manual tasks
 
 ### DevOps Engineer | Indigo AG
 *October 2022–February 2024*
@@ -69,7 +69,7 @@ permalink: /resume/
 
 ## Education
 
-- Diamond Oaks Career Campus — Computer Technician and Networking Program, 2013
+- Diamond Oaks Career Campus — Computer Technician and Networking Vocational Program, 2013
 - Microsoft Certified: Azure Fundamentals, 2020
 - LPI Linux Foundations, 2021
 - AWS Certified Cloud Practitioner, 2022–2025
