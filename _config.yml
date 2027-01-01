@@ -1,0 +1,24 @@
+title: Anthony Byrd's blog
+subtitle: Unexpectedly, it works as intended.
+description: Anthony Byrd's blog
+url: "https://fyrebyrd75.github.io"
+baseurl: ""
+github_username: Fyrebyrd75
+linkedin_username: anthonybyrd
+profile_image: /assets/headshot.jpg
+
+defaults:
+  - scope:
+      path: "**/*.md"
+      type: pages
+    values:
+      layout: page
+  - scope:
+      path: ""
+      type: posts
+    values:
+      layout: post
+
+theme: minima
+plugins:
+  - jekyll-feed
