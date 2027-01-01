@@ -4,15 +4,14 @@ A Jekyll blog using the Minima theme with Solarized Dark colors, ready for GitHu
 
 ## Run locally
 
-Install Ruby 4.0 and Bundler. On Windows, use RubyInstaller with Devkit and
-complete the MSYS2 setup so native dependencies can be installed. Then run:
+Install and start Docker Desktop, then run this from the project directory:
 
 ```sh
-bundle install
-bundle exec jekyll serve
+docker compose up
 ```
 
-Visit <http://localhost:4000>. Restart Jekyll after changing `_config.yml`.
+Visit <http://localhost:4000>. Press Ctrl+C to stop the server. Restart Jekyll
+after changing `_config.yml`.
 
 ## Personalize
 
