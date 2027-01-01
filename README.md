@@ -16,12 +16,12 @@ Visit <http://localhost:4000>. Restart Jekyll after changing `_config.yml`.
 
 ## Personalize
 
-- Edit `about.md` to update the information page.
+- Edit `.md` to update the information page.
 - Upload a photo to `assets/images/` and set `profile_image` in `_config.yml`
   to its site-relative path, for example `/assets/images/profile.jpg`.
 - Set `linkedin_username` in `_config.yml` to the part of your LinkedIn
   profile URL after `https://www.linkedin.com/in/`. A LinkedIn link will appear
-  on the About page and in the footer.
+  on the  page and in the footer.
 - Replace `assets/LI-In-Bug.png` to change the LinkedIn footer icon.
 - Add pages as `.md` files. They use the `page` layout automatically, so the
   front matter only needs a title:
