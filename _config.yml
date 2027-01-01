@@ -22,3 +22,6 @@ defaults:
 theme: minima
 plugins:
   - jekyll-feed
+
+sass:
+  quiet_deps: true
