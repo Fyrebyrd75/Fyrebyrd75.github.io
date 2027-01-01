@@ -2,7 +2,7 @@ source "https://rubygems.org"
 
 gem "bigdecimal"
 gem "jekyll", "~> 4.4"
-gem "minima", "~> 2.5.1"
+gem "minima", "~> 2.5.2"
 gem "webrick", "~> 1.9"
 
 group :jekyll_plugins do

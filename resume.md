@@ -19,6 +19,7 @@ permalink: /resume/
 *April 2024–September 2024*
 
 - Responsible for administration and maintenance of Red Hat Enterprise Linux servers and Microsoft Windows Server products in a VMware vSphere environment.
+- Supported and strengthened the resilience of containerized workloads.
 - Performed preventative maintenance on physical server hosts, ensuring optimal performance and uptime.
 - Configured and implemented remote networking solutions for physical equipment, enabling administration and remote access.
 - Worked collaboratively within a team to resolve incidents in a timely manner.
