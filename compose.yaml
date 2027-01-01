@@ -1,0 +1,19 @@
+services:
+  jekyll:
+    image: ruby:3.3
+    working_dir: /srv/jekyll
+    volumes:
+      - .:/srv/jekyll
+      - bundle_cache:/usr/local/bundle
+    environment:
+      BUNDLE_PATH: /usr/local/bundle
+    ports:
+      - "4000:4000"
+      - "35729:35729"
+    command: >
+      sh -c "gem install bundler -v 4.1.4 --no-document &&
+      bundle _4.1.4_ install &&
+      bundle _4.1.4_ exec jekyll serve --host 0.0.0.0 --livereload"
+
+volumes:
+  bundle_cache:
