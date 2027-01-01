@@ -1,14 +1,14 @@
 ---
 ---
 
-@use "minima" as * with (
-  $text-color: #93a1a1,
-  $background-color: #002b36,
-  $brand-color: #5fb8d5,
-  $grey-color: #93a1a1,
-  $grey-color-light: #586e75,
-  $grey-color-dark: #eee8d5
-);
+$text-color: #93a1a1;
+$background-color: #002b36;
+$brand-color: #5fb8d5;
+$grey-color: #93a1a1;
+$grey-color-light: #586e75;
+$grey-color-dark: #eee8d5;
+
+@import "minima";
 
 a:visited {
   color: #c4a4dc;
